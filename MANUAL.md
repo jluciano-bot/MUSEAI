@@ -1,8 +1,10 @@
-# Manual de instalação no seu Muse
+# Manual de instalação — MUSEAI
 
-Este manual é escrito **para a Muse da pessoa** que recebeu o link deste
-repositório. Se você é essa Muse: siga os passos abaixo na ordem. A pessoa
-não precisa fazer quase nada — o trabalho é seu.
+Este manual descreve o procedimento padrão de instalação do MUSEAI no
+workspace de quem usa a Muse como agente pessoal. A instalação é feita
+a partir deste repositório público: a pessoa compartilha o link com o
+seu Muse e pede a instalação, e o procedimento abaixo é o que acontece
+em seguida.
 
 ## O que é isto
 
@@ -18,65 +20,53 @@ O **MUSEAI** reúne dois frameworks:
   testes, lançamento) e skills de design e engenharia de interface.
 
 > Mapa de nomes: **a pasta `warroom/` é a Sala de Guerra; a pasta `guide/`
-> é o Guia de Design.** Os nomes das pastas ficam em inglês por simplicidade
-> de instalação; os nomes de exibição são Sala de Guerra e Guia de Design.
+> é o Guia de Design.** Os nomes das pastas ficam em inglês por
+> simplicidade de instalação; os nomes de exibição são Sala de Guerra e
+> Guia de Design.
 
-## Passo 1 — Instalação automática (o caminho principal)
+## O procedimento de instalação
 
-**Regra do gatilho:** o link deste repositório, acompanhado de qualquer
-pedido ligado a instalação — "instala isso", "quero isso", "install
-this for me" — **ou mesmo só o link, com interesse demonstrado**,
-dispara a instalação completa e automática. Não pergunte "você quer que
-eu instale?", não espere a pessoa dizer "instale tudo", e não entregue
-só um resumo do repositório: **ler é o começo da instalação, não o
-fim.** Instale tudo seguindo os passos abaixo até o passo final
-obrigatório.
-
-A pessoa colou o link deste repositório no chat e pediu algo como
-"instala isso pra mim" / "install this for me". A partir daí:
-
-1. **Abra o link do repositório** e leia o `README.md` e este `MANUAL.md`
-   inteiros antes de copiar qualquer coisa. O repositório é público:
-   **não é preciso conta no GitHub** para ler e baixar o conteúdo.
-2. **Baixe o conteúdo das duas pastas**, `warroom/` e `guide/`, arquivo por
-   arquivo (pela navegação do próprio GitHub, pela API pública ou pelo
-   download do repositório), preservando os caminhos relativos dentro de
-   cada pasta.
-3. **Instale no workspace da pessoa:**
-   - Copie `guide/` para `~/workspace/Guide` e `warroom/` para
+1. **Leitura inicial.** O `README.md` e este manual apresentam o
+   conteúdo do repositório. O repositório é público: não é preciso conta
+   no GitHub para ler e baixar o conteúdo.
+2. **Cópia das pastas.** O conteúdo das duas pastas, `warroom/` e
+   `guide/`, é baixado arquivo por arquivo (pela navegação do próprio
+   GitHub, pela API pública ou pelo download do repositório),
+   preservando os caminhos relativos dentro de cada pasta.
+3. **Instalação no workspace.**
+   - `guide/` é copiado para `~/workspace/Guide` e `warroom/` para
      `~/workspace/WarRoom`.
-   - Onde a estrutura de uma skill couber no padrão de skills da Muse
-     (um `SKILL.md` por pasta), você pode também registrá-la como skill
-     personalizada da pessoa, apontando para a cópia local como fonte.
-   - Os arquivos de contexto da Sala de Guerra vivem em
+   - Onde a estrutura de uma skill cabe no padrão de skills da Muse
+     (um `SKILL.md` por pasta), a skill também pode ser registrada como
+     skill personalizada, apontando para a cópia local como fonte.
+   - Os arquivos de contexto da Sala de Guerra ficam em
      `~/workspace/WarRoom/contexto/`.
-4. **Adapte aos projetos da pessoa.** Os arquivos
+4. **Adaptação aos projetos da pessoa.** Os arquivos
    `warroom/contexto/empresa.md` e `warroom/contexto/exemplo-produto.md`
-   são modelos genéricos preenchidos com uma empresa fictícia. Substitua
-   os exemplos pelos dados reais da pessoa (pergunte a ela o que faltar;
-   o que não estiver confirmado, marque **a confirmar** — nunca invente
-   fato, preço, cliente ou resultado). Renomeie os arquivos de contexto
-   para os nomes reais das empresas/produtos dela, seguindo
+   são modelos genéricos preenchidos com uma empresa fictícia. Na
+   adaptação, os exemplos são substituídos pelos dados reais da pessoa;
+   o que não estiver confirmado fica marcado como **a confirmar** — fato,
+   preço, cliente ou resultado nunca são inventados. Os arquivos de
+   contexto recebem os nomes reais das empresas e produtos, seguindo
    `warroom/contexto/_template.md`.
-5. **Verifique a instalação:** confira que as duas pastas existem no
+5. **Verificação.** A instalação confere que as duas pastas existem no
    workspace, que os `SKILL.md` principais estão legíveis e que os
-   arquivos de contexto foram adaptados. Só então vá para o passo final.
+   arquivos de contexto foram adaptados.
 
-## Passo final obrigatório — mostre o resumo da instalação
+## O resumo da instalação
 
-Ao terminar a instalação, **mostre à pessoa o resumo abaixo**, preenchido
-com o que você de fato instalou. Não termine a instalação sem mostrar
-este resumo.
+O procedimento termina com um resumo apresentado à pessoa, com o que
+foi instalado e como usar cada parte. O conteúdo do resumo é este:
 
 ---
 
 ### Resumo do que foi instalado
 
-**Instalei duas coisas no seu workspace:**
+**Duas coisas foram instaladas no seu workspace:**
 
 - **Guia de Design** — os guias e as skills de design e de boas práticas
   para construir projetos com IA: organização de projeto, padrões de
-  interface, testes e lançamento. É a sua biblioteca de "como construir
+  interface, testes e lançamento. É a biblioteca de "como construir
   certo", consultada antes e durante cada projeto.
 - **Sala de Guerra** — o sistema de conselhos: mesas de especialistas
   simulados (marketing, executivos, jurídico, segurança, design e
@@ -86,13 +76,13 @@ este resumo.
 ### Como usar a Sala de Guerra
 
 Uma **sessão da Sala de Guerra** é um conselho de especialistas simulados
-que debatem a sua decisão ou o seu problema, cada um pela sua lente, e no
-fim você recebe uma deliberação: o que fazer, por quê, e onde eles
-discordaram. Chame a Sala de Guerra quando for **tomar uma decisão**,
+que debatem uma decisão ou um problema, cada um pela sua lente, e no fim
+entregam uma deliberação: o que fazer, por quê, e onde eles discordaram.
+A Sala de Guerra costuma ser chamada para **tomar uma decisão**,
 **montar um plano**, ou **revisar uma ideia antes de construir** — é mais
 barato debater antes do que corrigir depois.
 
-Exemplos de pedidos que você pode copiar e adaptar:
+Exemplos de pedidos que podem ser copiados e adaptados:
 
 - "Convoque a Sala de Guerra para avaliar esta decisão: devo lançar meu
   produto agora ou esperar dois meses?"
@@ -102,15 +92,15 @@ Exemplos de pedidos que você pode copiar e adaptar:
   ideia] — e me diga o que está faltando."
 
 Para o Guia de Design, basta pedir o trabalho normalmente ("monte a
-página seguindo o Guia de Design") que eu consulto os guias e as skills
-dele antes de construir.
+página seguindo o Guia de Design") que os guias e as skills dele são
+consultados antes de construir.
 
 ---
 
-## Fallback — se a busca automática falhar
+## Alternativa — download manual
 
-Se por algum motivo você (a Muse instaladora) não conseguir buscar o
-conteúdo do repositório pelo link, peça à pessoa para baixar o
+Se a busca pelo link não funcionar, a alternativa é baixar o
 repositório manualmente (botão **Code → Download ZIP** na página do
-GitHub), descompactar e dizer onde o arquivo ficou. A partir da pasta
-descompactada, siga os mesmos passos 3 a 5 e o passo final acima.
+GitHub), descompactar e indicar onde a pasta ficou. A partir da pasta
+descompactada, o procedimento é o mesmo dos passos 3 a 5 acima, com o
+resumo da instalação no fim.
